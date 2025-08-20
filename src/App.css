@@ -1,0 +1,68 @@
+/* Root container full width background */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  height: 6em;
+  margin: 1em;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.2));
+}
+
+/* Card */
+.card {
+  padding: 2rem;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem; /* Card ke andar ka gap */
+}
+
+/* Buttons container */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;   /* ✅ Buttons ke beech gap */
+}
+
+/* Buttons */
+button {
+  padding: 0.6rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+  width: 140px;   /* ✅ thodi badi but perfect width */
+}
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+}
+
+/* Docs text */
+.read-the-docs {
+  color: #444;
+  margin-top: 1rem;
+}
